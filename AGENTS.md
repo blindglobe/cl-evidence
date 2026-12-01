@@ -1,16 +1,21 @@
+-*- mode: markdown-ts-mode -*-
+
+
 # AGENTS.md
 
 Guidance for AI coding agents working in this repository.
 
 ## Project
 
-**cl-evidence** is a system for generating evidence in support of knowledge.
-Knowledge is modelled as **claims** (statements that carry a *confidence* in
-[0,1]); **evidence** are observations that *support* or *refute* a claim (a
-signed *strength* in [-1,1]); and a claim's confidence is derived by combining
-its evidence against a *prior* belief. Evidence is ultimately drawn from
-empirical and model-based description of data, which is why the system depends
-on **cl-dataframe** for the data layer.
+**cl-evidence** is a system for generating evidence in support of
+knowledge.  Knowledge is modelled as **claims** (statements that carry
+a *confidence* in [0,1]); **evidence** are summaries of datasets,
+represented here as dataframes, where the summaries *support* or *refute* a claim (a
+signed *strength* in [-1,1]); and a claim's confidence is derived by
+combining its evidence against a *prior* belief. Evidence is
+ultimately drawn from empirical and model-based description of data,
+which is why the system depends on **cl-dataframe** for the data
+layer.
 
 - Language: **ANSI Common Lisp** (no implementation-specific extensions beyond
   the portability caveats below).
@@ -19,7 +24,7 @@ on **cl-dataframe** for the data layer.
   `IT.BESE.FIVEAM`).
 - License: MIT. Version: `0.1.0` (see `cl-evidence.asd`).
 - External dependency: **cl-dataframe** (the data layer; used when evidence is
-  generated from data). Tests also pull in **fiveam**.
+  generated from summaries of the data). Tests also pull in **fiveam**.
 
 ## Directory layout
 

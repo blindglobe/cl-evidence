@@ -1,3 +1,6 @@
+-*- mode: markdown-ts-mode -*-
+
+
 # SKILLS.md
 
 Reusable, step-by-step recipes for common tasks in **cl-evidence**. Read

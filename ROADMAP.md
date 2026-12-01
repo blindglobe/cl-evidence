@@ -1,3 +1,6 @@
+-*- mode: markdown-ts-mode -*-
+
+
 # ROADMAP — open questions and future epics
 
 Working notes. Items here are **not decided**: each "Q" is a real choice left to

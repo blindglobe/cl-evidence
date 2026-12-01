@@ -1,3 +1,6 @@
+-*- mode: markdown-ts-mode -*-
+
+
 # cl-evidence
 
 A Common Lisp system for **generating evidence in support of knowledge**.
