@@ -1,0 +1,8 @@
+# Build artifacts (not source) — recompile from the .lisp files.
+*.fas
+*.fasl
+*.dfsl
+*.tdb
+*#
+#.#
+**/*~
